@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "draft": false,
+  "profile": {
+    "name": "Viperr",
+    "handle": "@viperr",
+    "eyebrow": "",
+    "headline": "",
+    "headlineAccent": "",
+    "bio": "Lawyer | Founder of AlfaDAO | Trader",
+    "xUrl": "https://x.com/viperr"
+  },
+  "links": [
+    {
+      "id": "pump",
+      "name": "Pump.Fun",
+      "description": "Best for social trading",
+      "category": "Trading Tools",
+      "icon": "tools",
+      "url": "https://pump.fun/join/Viperr",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/pump.svg"
+    },
+    {
+      "id": "padre",
+      "name": "Padre",
+      "description": "Best for trading across multiple chains",
+      "category": "Trading Tools",
+      "icon": "tools",
+      "url": "https://trade.padre.gg/rk/viperr",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/padre.svg"
+    },
+    {
+      "id": "based",
+      "name": "Based Bot",
+      "description": "Best telegram bot and execution",
+      "category": "Trading Tools",
+      "icon": "tools",
+      "url": "https://t.me/based_eth_bot?start=r_viperrcrypto",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/based.jpg"
+    },
+    {
+      "id": "gmgn",
+      "name": "GMGN",
+      "description": "Best for web terminal due diligence",
+      "category": "Trading Tools",
+      "icon": "tools",
+      "url": "https://gmgn.ai/r/DvclvXNY",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/gmgn.png"
+    },
+    {
+      "id": "axiom",
+      "name": "Axiom",
+      "description": "Best UI/UX web terminal and wallet management",
+      "category": "Trading Tools",
+      "icon": "tools",
+      "url": "https://axiom.trade/@ninjas",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/axiom.png"
+    },
+    {
+      "id": "cove",
+      "name": "Cove",
+      "description": "Best telegram bot for atomic swaps",
+      "category": "Trading Tools",
+      "icon": "tools",
+      "url": "https://t.me/cove_trading_bot?start=ref_viperrcrypto",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/cove.jpg"
+    },
+    {
+      "id": "hyperliquid",
+      "name": "Hyperliquid",
+      "description": "",
+      "category": "Perp Platforms",
+      "icon": "tools",
+      "url": "https://app.hyperliquid.xyz/join/VIPERRCRYPTO",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/hyperliquid.png"
+    },
+    {
+      "id": "arcus",
+      "name": "Arcus",
+      "description": "",
+      "category": "Perp Platforms",
+      "icon": "tools",
+      "url": "https://app.arcus.xyz/ref/QUEUE",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/arcus.svg"
+    },
+    {
+      "id": "etherfi",
+      "name": "ether.fi",
+      "description": "",
+      "category": "Crypto Cards",
+      "icon": "tools",
+      "url": "https://www.ether.fi/@viperrcrypto",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/etherfi.png"
+    },
+    {
+      "id": "plasma",
+      "name": "Plasma",
+      "description": "",
+      "category": "Crypto Cards",
+      "icon": "tools",
+      "url": "https://plasma.org/download/REWARD",
+      "code": "",
+      "featured": false,
+      "enabled": true,
+      "logo": "./images/logos/plasma.svg"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "x",
+      "name": "X",
+      "description": "",
+      "label": "X",
+      "icon": "x",
+      "url": "https://x.com/viperr",
+      "enabled": true
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "description": "",
+      "label": "Telegram",
+      "icon": "telegram",
+      "url": "https://t.me/viperrcrypto",
+      "enabled": true
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "description": "",
+      "label": "Discord",
+      "icon": "discord",
+      "url": "https://discord.com/users/295800569791119360",
+      "username": "Viperr",
+      "enabled": true
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "description": "",
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/viperrcrypto",
+      "enabled": true
+    },
+    {
+      "id": "business",
+      "name": "Email",
+      "description": "",
+      "label": "Email",
+      "icon": "mail",
+      "url": "",
+      "enabled": false
+    }
+  ],
+  "designRevision": 7
+}
